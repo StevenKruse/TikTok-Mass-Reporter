@@ -56,5 +56,3 @@ If you want to use proxy youself then put in `config.json`, in this format.
   "proxy": "http://user:passw@pip:port"
 }
 ```
-
-## Preview
